@@ -12,13 +12,6 @@ public class Calculadora {
        private double numUno;
     private double numDos;
 
-    public Calculadora() {
-    }
-
-    public Calculadora(double numUno, double numDos) {
-        this.numUno = numUno;
-        this.numDos = numDos;
-    }
 
     public double getNumUno() {
         return numUno;

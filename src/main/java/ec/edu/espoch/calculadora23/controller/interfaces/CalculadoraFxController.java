@@ -74,12 +74,21 @@ public class CalculadoraFxController {
         this.lblResultado.setText("Resultado: " + resultado);
     }
 
+    public String getNumero1() {
+        return txtNumero1.getText();
+    }
+
+    public String getNumero2() {
+        return txtNumero2.getText();
+    }
+
     public void mostrar(double resultado) {
         lblResultado.setText("Resultado: " + resultado);
     }
 
-    public void mostrarerror() {
+    public void mostrarError() {
         lblResultado.setText("Error de datos");
 
     }
+
 }

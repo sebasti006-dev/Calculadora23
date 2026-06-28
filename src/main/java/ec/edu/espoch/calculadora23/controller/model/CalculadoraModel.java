@@ -14,27 +14,23 @@ import ec.edu.espoch.calculadora23.model.objeto.Calculadora;
  * @author Sebas
  */
 public class CalculadoraModel {
+    private Calculadora calculadora;
+    private CalculadoraFxController controllerInterface;
+    private InterCalculadora metodosCalcu = new Calculadoras();
 
-    public double sumarNumeros(double numeroUno, double numeroDos) {
-        return numeroUno + numeroDos;
-    }
+  public CalculadoraModel(CalculadoraFxController controllerInterface) {
 
-    public double restarNumeros(double numeroUno, double numeroDos) {
-        return numeroUno - numeroDos;
-    }
-
-    public double multiplicarNumeros(double numeroUno, double numeroDos) {
-        return numeroUno * numeroDos;
-    }
-
-    public double dividirNumeros(double numeroUno, double numeroDos) {
-
-        if (numeroDos == 0) {
-            throw new ArithmeticException("No se puede dividir para cero");
-        }
-
-        return numeroUno / numeroDos;
-    }
+        this.controllerInterface = controllerInterface;
+        this.calculadora = new Calculadora();
+        this.metodosCalcu = new Calculadoras();
+  }
+   InterCalculadora metodoCalculo= new Calculadoras();
+public void controlador() {
+   double numUno= Double.parseDouble(controllerInterface.getNumero1() );
+   double numDos= Double.parseDouble(controllerInterface.getNumero2() );
+    
+    
+}
 
     public String EnviarNumUno(String numUno) {
         return numUno;
