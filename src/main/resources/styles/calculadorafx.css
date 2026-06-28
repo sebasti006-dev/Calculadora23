@@ -1,0 +1,74 @@
+.root{
+    -fx-background-color: linear-gradient(to bottom, #F8FAFC, #E2E8F0);
+    -fx-font-family: "Segoe UI";
+}
+
+.card{
+    -fx-background-color: white;
+    -fx-background-radius: 30;
+    -fx-padding: 35;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.18), 25, 0, 0, 8);
+}
+
+.icono{
+    -fx-font-size: 38px;
+}
+
+.titulo{
+    -fx-font-size: 34px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1F2937;
+}
+
+.text-field{
+    -fx-pref-width: 300;
+    -fx-pref-height: 45;
+    -fx-font-size: 16px;
+    -fx-background-color: #F9FAFB;
+    -fx-background-radius: 14;
+    -fx-border-radius: 14;
+    -fx-border-color: #D1D5DB;
+    -fx-border-width: 1.5;
+    -fx-padding: 10;
+}
+
+.text-field:focused{
+    -fx-background-color: white;
+    -fx-border-color: #2563EB;
+    -fx-effect: dropshadow(gaussian, rgba(37,99,235,0.25), 8, 0, 0, 0);
+}
+
+.boton{
+    -fx-pref-width: 58;
+    -fx-pref-height: 58;
+    -fx-background-radius: 16;
+    -fx-background-color: #2563EB;
+    -fx-text-fill: white;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.boton:hover{
+    -fx-background-color: #1D4ED8;
+    -fx-scale-x: 1.08;
+    -fx-scale-y: 1.08;
+}
+
+.boton:pressed{
+    -fx-background-color: #1E40AF;
+    -fx-scale-x: 0.98;
+    -fx-scale-y: 0.98;
+}
+
+.resultado{
+    -fx-background-color: #EFF6FF;
+    -fx-background-radius: 16;
+    -fx-border-radius: 16;
+    -fx-border-color: #3B82F6;
+    -fx-border-width: 2;
+    -fx-padding: 15;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1E3A8A;
+}
